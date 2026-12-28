@@ -5,7 +5,7 @@ import Testing
 
 /// One selection over a whole answer (issue 91): a drag from any of its
 /// blocks to any other, and what is copied for it.
-@Suite(.serialized) @MainActor
+@Suite(.serialized, .enabled("needs a farm test screen") { await TestScreen.available }) @MainActor
 struct AnswerSelectionTests {
     final class KeyWindow: NSWindow {
         override var isKeyWindow: Bool { true }
@@ -31,7 +31,7 @@ struct AnswerSelectionTests {
     }
 
     /// An answer in a window, pressed and dragged by real events.
-    final class Desk {
+    @MainActor final class Desk {
         let words: Words
         let window: KeyWindow
         let host: NSView
@@ -48,6 +48,8 @@ struct AnswerSelectionTests {
             window.isReleasedWhenClosed = false
             window.appearance = NSAppearance(named: dark ? .darkAqua : .aqua)
             window.contentView = host
+            let screen = try #require(TestScreen.screen).visibleFrame
+            window.setFrameOrigin(NSPoint(x: screen.minX + 32, y: screen.maxY - host.frame.height - 32))
             window.orderFrontRegardless()
             host.layoutSubtreeIfNeeded()
             Self.settle()
@@ -205,6 +207,27 @@ struct AnswerSelectionTests {
         try desk.drag(try desk.place("Read"), try desk.place("first", end: true))
         #expect(desk.words.opened.count == 1)
         #expect(desk.layer.words == "Read the guide first")
+    }
+
+    /// Yab's own pages and mail addresses open too, with no site's icon.
+    @Test(arguments: ["yab://mail#thread=one|two", "yab://you#work", "mailto:sam@example.com"])
+    func aLinkOffTheWebOpens(address: String) throws {
+        let desk = try Desk("Read [the note](\(address)) first.")
+        defer { desk.close() }
+        let at = try desk.place("note")
+        try desk.send(.leftMouseDown, at)
+        try desk.send(.leftMouseUp, at)
+        #expect(desk.words.opened.map(\.absoluteString) == [try #require(URL(string: address)).absoluteString])
+        #expect(desk.layer.found().first?.copy.laid == "Read the note first.")
+    }
+
+    /// What `bench answer-links` reads in a test run.
+    @Test func aTestRunFindsTheLinks() throws {
+        let desk = try Desk("Read [the guide](https://example.com/guide) first.")
+        defer { desk.close() }
+        let mine = AnswerLinks.shared.live.allObjects.filter { $0.view === desk.layer }
+        #expect(mine.count == 1)
+        #expect(mine.first?.onScreen().contains { $0["url"] as? String == "https://example.com/guide" } == true)
     }
 
     @Test func mathIsCopiedAsTeX() throws {

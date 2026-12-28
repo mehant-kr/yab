@@ -119,7 +119,7 @@ struct ChatHeadingTests {
     }
 
     /// What an answer written out costs, for comparing two builds of it.
-    @Test(.enabled(if: ProcessInfo.processInfo.environment["YAB_FARM_OUT"] != nil))
+    @Test(.enabled(if: ProcessInfo.processInfo.environment["YAB_FARM_OUT"] != nil), .enabled("needs a farm test screen") { await TestScreen.available })
     func cost() async throws {
         for (name, text) in [("words", Self.answer + "\n\n" + Self.long), ("math", Self.math)] {
         func cpu() -> Double {

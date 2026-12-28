@@ -15,7 +15,7 @@ final class AnswerLinks: ObservableObject {
     @Published private(set) var arrivals = 0
     private var asked: Set<String> = []
     private var drawn: [String: NSImage] = [:]
-    /// The words with links on screen, in a test run (bench answer-links).
+    /// The answers on screen, in a test run (bench answer-links).
     let live = NSHashTable<LinkSpots>.weakObjects()
 
     /// A site's icon arrived (AppStartup's Favicons.arrived).
@@ -118,7 +118,8 @@ final class LinkSpots {
         guard now != on else { return }
         if on != nil { KeyTip.shared.leave(self) }
         on = now
-        if let now { KeyTip.shared.hover(self, title: AnswerLinks.tip(now), shortcut: nil, side: .pointer) }
+        // Yab's own pages and mail have no address worth reading.
+        if let now, AnswerLinks.host(now) != nil { KeyTip.shared.hover(self, title: AnswerLinks.tip(now), shortcut: nil, side: .pointer) }
     }
 
     /// The links' rects on screen, from the top left of the first one.

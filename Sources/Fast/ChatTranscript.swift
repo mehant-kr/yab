@@ -1568,9 +1568,9 @@ enum RichMemo {
             }
             var made = pieces(words, size: size, room: room)
             if bold { made = made.fontWeight(.semibold) }
-            if let url = run.link, let host = AnswerLinks.host(url) {
+            if let url = run.link {
                 // One icon for a link, however many runs its words are.
-                if url != last { text = text + AnswerLinks.shared.icon(host, size: size).customAttribute(LinkSpot(url: url)) }
+                if url != last, let host = AnswerLinks.host(url) { text = text + AnswerLinks.shared.icon(host, size: size).customAttribute(LinkSpot(url: url)) }
                 made = made.customAttribute(LinkSpot(url: url))
             }
             last = run.link

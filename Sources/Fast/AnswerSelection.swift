@@ -361,6 +361,7 @@ final class AnswerSelectionView: NSView, NSMenuItemValidation, NSServicesMenuReq
         layer?.addSublayer(wash)
         links.view = self
         links.read = { [weak self] in self?.found().flatMap(\.links) ?? [] }
+        if Store.testing { AnswerLinks.shared.live.add(links) }
         setAccessibilityElement(false)
     }
 
