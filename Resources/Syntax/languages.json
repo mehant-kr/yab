@@ -1,0 +1,1838 @@
+{
+"abap": [
+"abap",
+"ABAP"
+],
+"abnf": [
+"abnf",
+"ABNF"
+],
+"actionscript": [
+"actionscript",
+"ActionScript"
+],
+"ada": [
+"ada",
+"Ada"
+],
+"adoc": [
+"asciidoc",
+"AsciiDoc"
+],
+"agda": [
+"agda",
+"Agda"
+],
+"al": [
+"al",
+"AL"
+],
+"antlr4": [
+"antlr4",
+"ANTLR4"
+],
+"apacheconf": [
+"apacheconf",
+"Apache Configuration"
+],
+"apex": [
+"apex",
+"Apex"
+],
+"apl": [
+"apl",
+"APL"
+],
+"applescript": [
+"applescript",
+"AppleScript"
+],
+"aql": [
+"aql",
+"AQL"
+],
+"arduino": [
+"arduino",
+"Arduino"
+],
+"arff": [
+"arff",
+"ARFF"
+],
+"arm-asm": [
+"armasm",
+"ARM Assembly"
+],
+"armasm": [
+"armasm",
+"ARM Assembly"
+],
+"art": [
+"arturo",
+"Arturo"
+],
+"arturo": [
+"arturo",
+"Arturo"
+],
+"asciidoc": [
+"asciidoc",
+"AsciiDoc"
+],
+"asm": [
+"nasm",
+"Assembly"
+],
+"asm6502": [
+"asm6502",
+"6502 Assembly"
+],
+"asmatmel": [
+"asmatmel",
+"Atmel AVR Assembly"
+],
+"aspnet": [
+"aspnet",
+"ASP.NET (C#)"
+],
+"assembly": [
+"nasm",
+"Assembly"
+],
+"astro": [
+"markup",
+"Astro"
+],
+"atom": [
+"markup",
+"Atom"
+],
+"autohotkey": [
+"autohotkey",
+"AutoHotkey"
+],
+"autoit": [
+"autoit",
+"AutoIt"
+],
+"avdl": [
+"avro-idl",
+"Avro IDL"
+],
+"avisynth": [
+"avisynth",
+"AviSynth"
+],
+"avro-idl": [
+"avro-idl",
+"Avro IDL"
+],
+"avs": [
+"avisynth",
+"AviSynth"
+],
+"awk": [
+"awk",
+"AWK"
+],
+"bash": [
+"bash",
+"Bash"
+],
+"basic": [
+"basic",
+"BASIC"
+],
+"bat": [
+"batch",
+"Batch"
+],
+"batch": [
+"batch",
+"Batch"
+],
+"bbcode": [
+"bbcode",
+"BBcode"
+],
+"bbj": [
+"bbj",
+"BBj"
+],
+"bicep": [
+"bicep",
+"Bicep"
+],
+"birb": [
+"birb",
+"Birb"
+],
+"bison": [
+"bison",
+"Bison"
+],
+"bnf": [
+"bnf",
+"BNF"
+],
+"bqn": [
+"bqn",
+"BQN"
+],
+"brainfuck": [
+"brainfuck",
+"Brainfuck"
+],
+"brightscript": [
+"brightscript",
+"BrightScript"
+],
+"bro": [
+"bro",
+"Bro"
+],
+"bsl": [
+"bsl",
+"BSL (1C:Enterprise)"
+],
+"c": [
+"c",
+"C"
+],
+"c#": [
+"csharp",
+"C#"
+],
+"c++": [
+"cpp",
+"C++"
+],
+"cc": [
+"cpp",
+"C++"
+],
+"cfc": [
+"cfscript",
+"CFScript"
+],
+"cfscript": [
+"cfscript",
+"CFScript"
+],
+"chaiscript": [
+"chaiscript",
+"ChaiScript"
+],
+"cil": [
+"cil",
+"CIL"
+],
+"cilk": [
+"cilkcpp",
+"Cilk/C++"
+],
+"cilk-c": [
+"cilkc",
+"Cilk/C"
+],
+"cilk-cpp": [
+"cilkcpp",
+"Cilk/C++"
+],
+"cilkc": [
+"cilkc",
+"Cilk/C"
+],
+"cilkcpp": [
+"cilkcpp",
+"Cilk/C++"
+],
+"cjs": [
+"javascript",
+"JavaScript"
+],
+"clike": [
+"clike",
+"C-like"
+],
+"clj": [
+"clojure",
+"Clojure"
+],
+"clojure": [
+"clojure",
+"Clojure"
+],
+"cmake": [
+"cmake",
+"CMake"
+],
+"cmd": [
+"batch",
+"Batch"
+],
+"cobol": [
+"cobol",
+"COBOL"
+],
+"coffee": [
+"coffeescript",
+"CoffeeScript"
+],
+"coffeescript": [
+"coffeescript",
+"CoffeeScript"
+],
+"conc": [
+"concurnas",
+"Concurnas"
+],
+"concurnas": [
+"concurnas",
+"Concurnas"
+],
+"conf": [
+"ini",
+"Config"
+],
+"console": [
+"shell-session",
+"Console"
+],
+"context": [
+"latex",
+"ConTeXt"
+],
+"cooklang": [
+"cooklang",
+"Cooklang"
+],
+"coq": [
+"coq",
+"Coq"
+],
+"cpp": [
+"cpp",
+"C++"
+],
+"crystal": [
+"crystal",
+"Crystal"
+],
+"cs": [
+"csharp",
+"C#"
+],
+"csharp": [
+"csharp",
+"C#"
+],
+"cshtml": [
+"cshtml",
+"Razor C#"
+],
+"csp": [
+"csp",
+"Content-Security-Policy"
+],
+"css": [
+"css",
+"CSS"
+],
+"csv": [
+"csv",
+"CSV"
+],
+"cts": [
+"typescript",
+"TypeScript"
+],
+"cuda": [
+"cpp",
+"CUDA"
+],
+"cue": [
+"cue",
+"CUE"
+],
+"cypher": [
+"cypher",
+"Cypher"
+],
+"d": [
+"d",
+"D"
+],
+"dart": [
+"dart",
+"Dart"
+],
+"dataweave": [
+"dataweave",
+"DataWeave"
+],
+"dax": [
+"dax",
+"DAX"
+],
+"dhall": [
+"dhall",
+"Dhall"
+],
+"diff": [
+"diff",
+"Diff"
+],
+"django": [
+"django",
+"Django/Jinja2"
+],
+"dns-zone": [
+"dns-zone-file",
+"DNS zone file"
+],
+"dns-zone-file": [
+"dns-zone-file",
+"DNS zone file"
+],
+"docker": [
+"docker",
+"Dockerfile"
+],
+"dockerfile": [
+"docker",
+"Dockerfile"
+],
+"dot": [
+"dot",
+"DOT (Graphviz)"
+],
+"dotenv": [
+"bash",
+"Env"
+],
+"dotnet": [
+"csharp",
+"C#"
+],
+"ebnf": [
+"ebnf",
+"EBNF"
+],
+"editorconfig": [
+"editorconfig",
+"EditorConfig"
+],
+"eiffel": [
+"eiffel",
+"Eiffel"
+],
+"ejs": [
+"ejs",
+"EJS"
+],
+"elisp": [
+"lisp",
+"Lisp"
+],
+"elixir": [
+"elixir",
+"Elixir"
+],
+"elm": [
+"elm",
+"Elm"
+],
+"emacs": [
+"lisp",
+"Lisp"
+],
+"emacs-lisp": [
+"lisp",
+"Lisp"
+],
+"env": [
+"bash",
+"Env"
+],
+"erb": [
+"erb",
+"ERB"
+],
+"erl": [
+"erlang",
+"Erlang"
+],
+"erlang": [
+"erlang",
+"Erlang"
+],
+"eta": [
+"ejs",
+"Eta"
+],
+"etlua": [
+"etlua",
+"Embedded Lua templating"
+],
+"ex": [
+"elixir",
+"Elixir"
+],
+"excel-formula": [
+"excel-formula",
+"Excel Formula"
+],
+"exs": [
+"elixir",
+"Elixir"
+],
+"f#": [
+"fsharp",
+"F#"
+],
+"factor": [
+"factor",
+"Factor"
+],
+"false": [
+"false",
+"False"
+],
+"firestore-security-rules": [
+"firestore-security-rules",
+"Firestore security rules"
+],
+"fish": [
+"bash",
+"Fish"
+],
+"flow": [
+"flow",
+"Flow"
+],
+"fortran": [
+"fortran",
+"Fortran"
+],
+"fs": [
+"fsharp",
+"F#"
+],
+"fsharp": [
+"fsharp",
+"F#"
+],
+"ftl": [
+"ftl",
+"FreeMarker Template Language"
+],
+"g4": [
+"antlr4",
+"ANTLR4"
+],
+"gamemakerlanguage": [
+"gml",
+"GameMaker Language"
+],
+"gap": [
+"gap",
+"GAP (CAS)"
+],
+"gawk": [
+"awk",
+"GAWK"
+],
+"gcode": [
+"gcode",
+"G-code"
+],
+"gdscript": [
+"gdscript",
+"GDScript"
+],
+"gedcom": [
+"gedcom",
+"GEDCOM"
+],
+"gettext": [
+"gettext",
+"gettext"
+],
+"gherkin": [
+"gherkin",
+"Gherkin"
+],
+"git": [
+"git",
+"Git"
+],
+"gitignore": [
+"ignore",
+".gitignore"
+],
+"glsl": [
+"glsl",
+"GLSL"
+],
+"gml": [
+"gml",
+"GameMaker Language"
+],
+"gn": [
+"gn",
+"GN"
+],
+"gni": [
+"gn",
+"GN"
+],
+"go": [
+"go",
+"Go"
+],
+"go-mod": [
+"go-module",
+"Go module"
+],
+"go-module": [
+"go-module",
+"Go module"
+],
+"golang": [
+"go",
+"Go"
+],
+"gradle": [
+"gradle",
+"Gradle"
+],
+"graphql": [
+"graphql",
+"GraphQL"
+],
+"groovy": [
+"groovy",
+"Groovy"
+],
+"gv": [
+"dot",
+"DOT (Graphviz)"
+],
+"h": [
+"c",
+"C"
+],
+"haml": [
+"haml",
+"Haml"
+],
+"handlebars": [
+"handlebars",
+"Handlebars"
+],
+"haskell": [
+"haskell",
+"Haskell"
+],
+"haxe": [
+"haxe",
+"Haxe"
+],
+"hbs": [
+"handlebars",
+"Handlebars"
+],
+"hcl": [
+"hcl",
+"HCL"
+],
+"hgignore": [
+"ignore",
+".hgignore"
+],
+"hlsl": [
+"hlsl",
+"HLSL"
+],
+"hoon": [
+"hoon",
+"Hoon"
+],
+"hpkp": [
+"hpkp",
+"HTTP Public-Key-Pins"
+],
+"hpp": [
+"cpp",
+"C++"
+],
+"hs": [
+"haskell",
+"Haskell"
+],
+"hsts": [
+"hsts",
+"HTTP Strict-Transport-Security"
+],
+"html": [
+"markup",
+"HTML"
+],
+"http": [
+"http",
+"HTTP"
+],
+"ichigojam": [
+"ichigojam",
+"IchigoJam"
+],
+"icon": [
+"icon",
+"Icon"
+],
+"icu-message-format": [
+"icu-message-format",
+"ICU Message Format"
+],
+"idr": [
+"idris",
+"Idris"
+],
+"idris": [
+"idris",
+"Idris"
+],
+"iecst": [
+"iecst",
+"Structured Text (IEC 61131-3)"
+],
+"ignore": [
+"ignore",
+".ignore"
+],
+"inform7": [
+"inform7",
+"Inform 7"
+],
+"ini": [
+"ini",
+"Ini"
+],
+"ino": [
+"arduino",
+"Arduino"
+],
+"io": [
+"io",
+"Io"
+],
+"j": [
+"j",
+"J"
+],
+"java": [
+"java",
+"Java"
+],
+"javadoc": [
+"javadoc",
+"JavaDoc"
+],
+"javadoclike": [
+"javadoclike",
+"JavaDoc-like"
+],
+"javascript": [
+"javascript",
+"JavaScript"
+],
+"javastacktrace": [
+"javastacktrace",
+"Java stack trace"
+],
+"jexl": [
+"jexl",
+"Jexl"
+],
+"jinja2": [
+"django",
+"Django/Jinja2"
+],
+"jl": [
+"julia",
+"Julia"
+],
+"jolie": [
+"jolie",
+"Jolie"
+],
+"jq": [
+"jq",
+"JQ"
+],
+"js": [
+"javascript",
+"JavaScript"
+],
+"jsdoc": [
+"jsdoc",
+"JSDoc"
+],
+"json": [
+"json",
+"JSON"
+],
+"json5": [
+"json5",
+"JSON5"
+],
+"jsonc": [
+"json5",
+"JSON with Comments"
+],
+"jsonl": [
+"json",
+"JSON Lines"
+],
+"jsonp": [
+"jsonp",
+"JSONP"
+],
+"jsstacktrace": [
+"jsstacktrace",
+"JS stack trace"
+],
+"jsx": [
+"jsx",
+"JSX"
+],
+"julia": [
+"julia",
+"Julia"
+],
+"keepalived": [
+"keepalived",
+"Keepalived Configure"
+],
+"keyman": [
+"keyman",
+"Keyman"
+],
+"kotlin": [
+"kotlin",
+"Kotlin"
+],
+"kt": [
+"kotlin",
+"Kotlin"
+],
+"kts": [
+"kotlin",
+"Kotlin Script"
+],
+"kum": [
+"kumir",
+"KuMir (КуМир)"
+],
+"kumir": [
+"kumir",
+"KuMir (КуМир)"
+],
+"kusto": [
+"kusto",
+"Kusto"
+],
+"latex": [
+"latex",
+"LaTeX"
+],
+"latte": [
+"latte",
+"Latte"
+],
+"ld": [
+"linker-script",
+"GNU Linker Script"
+],
+"less": [
+"less",
+"Less"
+],
+"lilypond": [
+"lilypond",
+"LilyPond"
+],
+"linker-script": [
+"linker-script",
+"GNU Linker Script"
+],
+"liquid": [
+"liquid",
+"Liquid"
+],
+"lisp": [
+"lisp",
+"Lisp"
+],
+"livescript": [
+"livescript",
+"LiveScript"
+],
+"llvm": [
+"llvm",
+"LLVM IR"
+],
+"log": [
+"log",
+"Log file"
+],
+"lolcode": [
+"lolcode",
+"LOLCODE"
+],
+"lua": [
+"lua",
+"Lua"
+],
+"ly": [
+"lilypond",
+"LilyPond"
+],
+"magma": [
+"magma",
+"Magma (CAS)"
+],
+"make": [
+"makefile",
+"Makefile"
+],
+"makefile": [
+"makefile",
+"Makefile"
+],
+"markdown": [
+"markdown",
+"Markdown"
+],
+"markup": [
+"markup",
+"HTML"
+],
+"markup-templating": [
+"markup-templating",
+"Markup templating"
+],
+"mata": [
+"mata",
+"Mata"
+],
+"mathematica": [
+"wolfram",
+"Mathematica"
+],
+"mathml": [
+"markup",
+"MathML"
+],
+"matlab": [
+"matlab",
+"MATLAB"
+],
+"maxscript": [
+"maxscript",
+"MAXScript"
+],
+"md": [
+"markdown",
+"Markdown"
+],
+"mel": [
+"mel",
+"MEL"
+],
+"mermaid": [
+"mermaid",
+"Mermaid"
+],
+"metafont": [
+"metafont",
+"METAFONT"
+],
+"metal": [
+"cpp",
+"Metal"
+],
+"mizar": [
+"mizar",
+"Mizar"
+],
+"mjs": [
+"javascript",
+"JavaScript"
+],
+"ml": [
+"ocaml",
+"OCaml"
+],
+"mm": [
+"objectivec",
+"Objective-C"
+],
+"mongodb": [
+"mongodb",
+"MongoDB"
+],
+"monkey": [
+"monkey",
+"Monkey"
+],
+"moon": [
+"moonscript",
+"MoonScript"
+],
+"moonscript": [
+"moonscript",
+"MoonScript"
+],
+"mscript": [
+"powerquery",
+"PowerQuery"
+],
+"mts": [
+"typescript",
+"TypeScript"
+],
+"mustache": [
+"handlebars",
+"Mustache"
+],
+"mysql": [
+"sql",
+"MySQL"
+],
+"n1ql": [
+"n1ql",
+"N1QL"
+],
+"n4js": [
+"n4js",
+"N4JS"
+],
+"n4jsd": [
+"n4js",
+"N4JS"
+],
+"nand2tetris-hdl": [
+"nand2tetris-hdl",
+"Nand To Tetris HDL"
+],
+"nani": [
+"naniscript",
+"Naninovel Script"
+],
+"naniscript": [
+"naniscript",
+"Naninovel Script"
+],
+"nasm": [
+"nasm",
+"NASM"
+],
+"nb": [
+"wolfram",
+"Mathematica Notebook"
+],
+"ndjson": [
+"json",
+"NDJSON"
+],
+"neon": [
+"neon",
+"NEON"
+],
+"nevod": [
+"nevod",
+"Nevod"
+],
+"nginx": [
+"nginx",
+"nginx"
+],
+"nim": [
+"nim",
+"Nim"
+],
+"nix": [
+"nix",
+"Nix"
+],
+"node": [
+"javascript",
+"JavaScript"
+],
+"npmignore": [
+"ignore",
+".npmignore"
+],
+"nsis": [
+"nsis",
+"NSIS"
+],
+"obj-c": [
+"objectivec",
+"Objective-C"
+],
+"objc": [
+"objectivec",
+"Objective-C"
+],
+"objective-c": [
+"objectivec",
+"Objective-C"
+],
+"objectivec": [
+"objectivec",
+"Objective-C"
+],
+"objectpascal": [
+"pascal",
+"Object Pascal"
+],
+"ocaml": [
+"ocaml",
+"OCaml"
+],
+"odin": [
+"odin",
+"Odin"
+],
+"opencl": [
+"opencl",
+"OpenCL"
+],
+"openqasm": [
+"openqasm",
+"OpenQasm"
+],
+"oscript": [
+"bsl",
+"OneScript"
+],
+"oz": [
+"oz",
+"Oz"
+],
+"parigp": [
+"parigp",
+"PARI/GP"
+],
+"parser": [
+"parser",
+"Parser"
+],
+"pascal": [
+"pascal",
+"Pascal"
+],
+"pascaligo": [
+"pascaligo",
+"Pascaligo"
+],
+"patch": [
+"diff",
+"Diff"
+],
+"pbfasm": [
+"purebasic",
+"PureBasic"
+],
+"pcaxis": [
+"pcaxis",
+"PC-Axis"
+],
+"pcode": [
+"peoplecode",
+"PeopleCode"
+],
+"peoplecode": [
+"peoplecode",
+"PeopleCode"
+],
+"perl": [
+"perl",
+"Perl"
+],
+"php": [
+"php",
+"PHP"
+],
+"phpdoc": [
+"phpdoc",
+"PHPDoc"
+],
+"pl": [
+"perl",
+"Perl"
+],
+"plain": [
+"",
+"Text"
+],
+"plaintext": [
+"",
+"Text"
+],
+"plant-uml": [
+"plant-uml",
+"PlantUML"
+],
+"plantuml": [
+"plant-uml",
+"PlantUML"
+],
+"plist": [
+"markup",
+"Property List"
+],
+"plsql": [
+"plsql",
+"PL/SQL"
+],
+"po": [
+"gettext",
+"gettext"
+],
+"postgres": [
+"sql",
+"PostgreSQL"
+],
+"postgresql": [
+"sql",
+"PostgreSQL"
+],
+"powerquery": [
+"powerquery",
+"PowerQuery"
+],
+"powershell": [
+"powershell",
+"PowerShell"
+],
+"pq": [
+"powerquery",
+"PowerQuery"
+],
+"processing": [
+"processing",
+"Processing"
+],
+"prolog": [
+"prolog",
+"Prolog"
+],
+"promql": [
+"promql",
+"PromQL"
+],
+"properties": [
+"properties",
+".properties"
+],
+"proto": [
+"protobuf",
+"Protocol Buffers"
+],
+"protobuf": [
+"protobuf",
+"Protocol Buffers"
+],
+"ps1": [
+"powershell",
+"PowerShell"
+],
+"psl": [
+"psl",
+"PATROL Scripting Language"
+],
+"psql": [
+"sql",
+"PostgreSQL"
+],
+"pug": [
+"pug",
+"Pug"
+],
+"puppet": [
+"puppet",
+"Puppet"
+],
+"pure": [
+"pure",
+"Pure"
+],
+"purebasic": [
+"purebasic",
+"PureBasic"
+],
+"purescript": [
+"purescript",
+"PureScript"
+],
+"purs": [
+"purescript",
+"PureScript"
+],
+"pwsh": [
+"powershell",
+"PowerShell"
+],
+"px": [
+"pcaxis",
+"PC-Axis"
+],
+"py": [
+"python",
+"Python"
+],
+"python": [
+"python",
+"Python"
+],
+"python3": [
+"python",
+"Python"
+],
+"q": [
+"q",
+"Q (kdb+ database)"
+],
+"qasm": [
+"openqasm",
+"OpenQasm"
+],
+"qml": [
+"qml",
+"QML"
+],
+"qore": [
+"qore",
+"Qore"
+],
+"qs": [
+"qsharp",
+"Q#"
+],
+"qsharp": [
+"qsharp",
+"Q#"
+],
+"r": [
+"r",
+"R"
+],
+"racket": [
+"racket",
+"Racket"
+],
+"razor": [
+"cshtml",
+"Razor C#"
+],
+"rb": [
+"ruby",
+"Ruby"
+],
+"rbnf": [
+"bnf",
+"RBNF"
+],
+"reason": [
+"reason",
+"Reason"
+],
+"regex": [
+"regex",
+"Regex"
+],
+"rego": [
+"rego",
+"Rego"
+],
+"renpy": [
+"renpy",
+"Ren'py"
+],
+"res": [
+"rescript",
+"ReScript"
+],
+"rescript": [
+"rescript",
+"ReScript"
+],
+"rest": [
+"rest",
+"reST (reStructuredText)"
+],
+"rip": [
+"rip",
+"Rip"
+],
+"rkt": [
+"racket",
+"Racket"
+],
+"roboconf": [
+"roboconf",
+"Roboconf"
+],
+"robot": [
+"robotframework",
+"Robot Framework"
+],
+"robotframework": [
+"robotframework",
+"Robot Framework"
+],
+"rpy": [
+"renpy",
+"Ren'py"
+],
+"rq": [
+"sparql",
+"SPARQL"
+],
+"rs": [
+"rust",
+"Rust"
+],
+"rss": [
+"markup",
+"RSS"
+],
+"ruby": [
+"ruby",
+"Ruby"
+],
+"rust": [
+"rust",
+"Rust"
+],
+"sas": [
+"sas",
+"SAS"
+],
+"sass": [
+"sass",
+"Sass (Sass)"
+],
+"scala": [
+"scala",
+"Scala"
+],
+"scheme": [
+"scheme",
+"Scheme"
+],
+"sclang": [
+"supercollider",
+"SuperCollider"
+],
+"scss": [
+"scss",
+"Sass (SCSS)"
+],
+"sh": [
+"bash",
+"Shell"
+],
+"sh-session": [
+"shell-session",
+"Shell session"
+],
+"shell": [
+"bash",
+"Shell"
+],
+"shell-session": [
+"shell-session",
+"Shell session"
+],
+"shellsession": [
+"shell-session",
+"Shell session"
+],
+"shortcode": [
+"bbcode",
+"Shortcode"
+],
+"sln": [
+"solution-file",
+"Solution file"
+],
+"smali": [
+"smali",
+"Smali"
+],
+"smalltalk": [
+"smalltalk",
+"Smalltalk"
+],
+"smarty": [
+"smarty",
+"Smarty"
+],
+"sml": [
+"sml",
+"SML"
+],
+"smlnj": [
+"sml",
+"SML/NJ"
+],
+"sol": [
+"solidity",
+"Solidity"
+],
+"solidity": [
+"solidity",
+"Solidity"
+],
+"solution-file": [
+"solution-file",
+"Solution file"
+],
+"soy": [
+"soy",
+"Soy (Closure Template)"
+],
+"sparql": [
+"sparql",
+"SPARQL"
+],
+"splunk-spl": [
+"splunk-spl",
+"Splunk SPL"
+],
+"sqf": [
+"sqf",
+"SQF: Status Quo Function (Arma 3)"
+],
+"sql": [
+"sql",
+"SQL"
+],
+"sqlite": [
+"sql",
+"SQLite"
+],
+"squirrel": [
+"squirrel",
+"Squirrel"
+],
+"ssml": [
+"markup",
+"SSML"
+],
+"stan": [
+"stan",
+"Stan"
+],
+"stata": [
+"stata",
+"Stata Ado"
+],
+"stylus": [
+"stylus",
+"Stylus"
+],
+"supercollider": [
+"supercollider",
+"SuperCollider"
+],
+"svelte": [
+"markup",
+"Svelte"
+],
+"svg": [
+"markup",
+"SVG"
+],
+"swift": [
+"swift",
+"Swift"
+],
+"systemd": [
+"systemd",
+"Systemd configuration file"
+],
+"t4": [
+"t4-cs",
+"T4 Text Templates (C#)"
+],
+"t4-cs": [
+"t4-cs",
+"T4 Text Templates (C#)"
+],
+"t4-templating": [
+"t4-templating",
+"T4 templating"
+],
+"t4-vb": [
+"t4-vb",
+"T4 Text Templates (VB)"
+],
+"tap": [
+"tap",
+"TAP"
+],
+"tcl": [
+"tcl",
+"Tcl"
+],
+"terminal": [
+"bash",
+"Terminal"
+],
+"terraform": [
+"hcl",
+"Terraform"
+],
+"tex": [
+"latex",
+"TeX"
+],
+"text": [
+"",
+"Text"
+],
+"textile": [
+"textile",
+"Textile"
+],
+"tf": [
+"hcl",
+"Terraform"
+],
+"toml": [
+"toml",
+"TOML"
+],
+"tremor": [
+"tremor",
+"Tremor"
+],
+"trickle": [
+"tremor",
+"trickle"
+],
+"trig": [
+"turtle",
+"TriG"
+],
+"troy": [
+"tremor",
+"troy"
+],
+"ts": [
+"typescript",
+"TypeScript"
+],
+"tsconfig": [
+"typoscript",
+"TSConfig"
+],
+"tsql": [
+"sql",
+"T-SQL"
+],
+"tsx": [
+"tsx",
+"TSX"
+],
+"tt2": [
+"tt2",
+"Template Toolkit 2"
+],
+"turtle": [
+"turtle",
+"Turtle"
+],
+"twig": [
+"twig",
+"Twig"
+],
+"txt": [
+"",
+"Text"
+],
+"typescript": [
+"typescript",
+"TypeScript"
+],
+"typoscript": [
+"typoscript",
+"TypoScript"
+],
+"uc": [
+"unrealscript",
+"UnrealScript"
+],
+"unrealscript": [
+"unrealscript",
+"UnrealScript"
+],
+"uorazor": [
+"uorazor",
+"UO Razor Script"
+],
+"uri": [
+"uri",
+"URI"
+],
+"url": [
+"uri",
+"URL"
+],
+"uscript": [
+"unrealscript",
+"UnrealScript"
+],
+"v": [
+"v",
+"V"
+],
+"vala": [
+"vala",
+"Vala"
+],
+"vb": [
+"visual-basic",
+"Visual Basic"
+],
+"vba": [
+"visual-basic",
+"VBA"
+],
+"vbnet": [
+"vbnet",
+"VB.Net"
+],
+"velocity": [
+"velocity",
+"Velocity"
+],
+"verilog": [
+"verilog",
+"Verilog"
+],
+"vhdl": [
+"vhdl",
+"VHDL"
+],
+"vim": [
+"vim",
+"vim"
+],
+"visual-basic": [
+"visual-basic",
+"Visual Basic"
+],
+"vue": [
+"markup",
+"Vue"
+],
+"warpscript": [
+"warpscript",
+"WarpScript"
+],
+"wasm": [
+"wasm",
+"WebAssembly"
+],
+"web-idl": [
+"web-idl",
+"Web IDL"
+],
+"webidl": [
+"web-idl",
+"Web IDL"
+],
+"webmanifest": [
+"json",
+"Web App Manifest"
+],
+"wgsl": [
+"wgsl",
+"WGSL"
+],
+"wiki": [
+"wiki",
+"Wiki markup"
+],
+"wl": [
+"wolfram",
+"Wolfram language"
+],
+"wolfram": [
+"wolfram",
+"Wolfram language"
+],
+"wren": [
+"wren",
+"Wren"
+],
+"xeora": [
+"xeora",
+"Xeora"
+],
+"xeoracube": [
+"xeora",
+"XeoraCube"
+],
+"xhtml": [
+"markup",
+"XHTML"
+],
+"xls": [
+"excel-formula",
+"Excel Formula"
+],
+"xlsx": [
+"excel-formula",
+"Excel Formula"
+],
+"xml": [
+"markup",
+"XML"
+],
+"xojo": [
+"xojo",
+"Xojo (REALbasic)"
+],
+"xquery": [
+"xquery",
+"XQuery"
+],
+"yaml": [
+"yaml",
+"YAML"
+],
+"yang": [
+"yang",
+"YANG"
+],
+"yml": [
+"yaml",
+"YAML"
+],
+"zig": [
+"zig",
+"Zig"
+],
+"zsh": [
+"bash",
+"Zsh"
+]
+}

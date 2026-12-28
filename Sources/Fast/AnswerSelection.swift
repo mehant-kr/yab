@@ -110,8 +110,19 @@ extension View {
             .backgroundPreferenceValue(AnswerSpans.self) { spans in
                 GeometryReader { room in AnswerSelectionLayer(spans: spans, room: room) }
             }
+            .overlayPreferenceValue(AnswerCodes.self) { codes in
+                GeometryReader { room in
+                    ForEach(codes.indices, id: \.self) { index in
+                        let place = room[codes[index].place]
+                        CodeCopy(code: codes[index].code)
+                            .frame(width: place.width, height: place.height, alignment: .trailing)
+                            .offset(x: place.minX, y: place.minY)
+                    }
+                }
+            }
             // Its own: an answer inside another view's words is not theirs.
             .transformPreference(AnswerSpans.self) { $0 = [] }
+            .transformPreference(AnswerCodes.self) { $0 = [] }
     }
 }
 

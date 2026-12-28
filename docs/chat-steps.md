@@ -80,6 +80,12 @@ doing is said in one place, the line under the chat's name in the head
   `answerSpan`, and a new one in `ChatBlock` or `ChatTable` must too. Copied,
   a list keeps its marks, a grid's cells have tabs between them and math is
   its TeX. Nothing is copied until you ask. Escape lets the words go.
+- Code is colored by its language's own rules (`CodeInk`, Prism's grammars in
+  `Resources/Syntax`), read off the main thread; only color changes, so
+  nothing moves when it comes. Under the code its language stands at the left
+  and Copy at the right, once the block is written. An answer's words take no
+  clicks, so the block keeps the room and the button is drawn over it
+  (`AnswerCodes`). A fence with no language says Text and stays plain.
 - It comes up where the typing capsule stood (`ChatArrival.message`), and
   each block after the first fades in and rises 6 as it starts
   (`BlockArrival`, `Motion.chatIn`). Only ink and place move, so what

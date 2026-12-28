@@ -54,7 +54,7 @@ struct ChatHeadingTests {
     @Test func onlyCardsLeaveTheWordsLine() {
         let blocks = ChatWords.blocks(Self.answer)
         #expect(blocks.indices.filter { !ChatWords.said(blocks[$0]) } == [7])
-        #expect(!ChatWords.said(.code("yab open")))
+        #expect(!ChatWords.said(.code("yab open", language: "sh")))
         #expect(!ChatWords.wide(blocks[7]))
         #expect(ChatWords.wide(.table([["A", "B", "C", "D"], ["1", "2", "3", "4"]])))
     }

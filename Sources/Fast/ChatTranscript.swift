@@ -1203,6 +1203,7 @@ struct ChatWords: View {
                         .hidden()
                         .accessibilityHidden(true)
                         .transformPreference(AnswerSpans.self) { $0 = [] }
+                        .transformPreference(AnswerCodes.self) { $0 = [] }
                 }
                 layout(blocks, writing: writing)
             }
@@ -1359,7 +1360,8 @@ struct ChatWords: View {
         case words(String)
         case item(String, mark: String)
         case table([[String]])
-        case code(String)
+        /// Its lines, and what its fence says it is written in.
+        case code(String, language: String)
         /// $$…$$ or \[…\] on lines of their own: math set apart.
         case math(String)
     }
@@ -1373,6 +1375,7 @@ struct ChatWords: View {
         var table: [[String]] = []
         var ruled = false
         var code: [String]?
+        var language = ""
         /// Math set apart being read: its lines so far, and what closes it.
         var math: (lines: [String], close: String)?
         var lines = text.components(separatedBy: "\n")
@@ -1391,11 +1394,12 @@ struct ChatWords: View {
             let line = raw.trimmingCharacters(in: .whitespaces)
             if line.hasPrefix("```") {
                 if let body = code {
-                    out.append(.code(body.joined(separator: "\n")))
+                    out.append(.code(body.joined(separator: "\n"), language: language))
                     code = nil
                 } else {
                     flush()
                     code = []
+                    language = line.drop { $0 == "`" }.trimmingCharacters(in: .whitespaces)
                 }
                 continue
             }
@@ -1448,7 +1452,7 @@ struct ChatWords: View {
                 words.append(line)
             }
         }
-        if let body = code { out.append(.code(body.joined(separator: "\n"))) }
+        if let body = code { out.append(.code(body.joined(separator: "\n"), language: language)) }
         // Math not closed yet waits for the rest; an answer that never
         // closes it shows it as written.
         if let open = math, !streaming {
@@ -1673,14 +1677,8 @@ private struct ChatBlock: View, Equatable {
                 self.words(words, size: size).lineSpacing(5)
             }
             .answerSpan(mark: mark + " ") { RichMemo.copy(words, size: size) }
-        case .code(let body):
-            Text(body)
-                .font(.system(size: 12, design: .monospaced))
-                .lineSpacing(3)
-                .padding(12)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(Palette.ink.opacity(0.04), in: RoundedRectangle(cornerRadius: Radius.control, style: .continuous))
-                .answerSpan { AnswerCopy(body) }
+        case .code(let body, let language):
+            CodeBlock(code: body, language: CodeLanguage(fence: language), writing: fresh)
         case .table(let rows):
             ChatTable(rows: rows)
         case .math(let tex):

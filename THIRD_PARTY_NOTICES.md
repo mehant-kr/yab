@@ -270,6 +270,11 @@ SOFTWARE.
 The DevTools source editor includes CodeMirror 6 packages, copyright Marijn Haverbeke and contributors, distributed under the MIT license. https://codemirror.net/
 
 
+## Prism
+
+Code in chat answers is colored with Prism 1.30.0, copyright (c) 2012 Lea Verou, distributed under the MIT license. The license is included in Resources/Syntax/prism-LICENSE. https://prismjs.com/
+
+
 ## axe-core
 
 Developer Tools accessibility audits bundle axe-core, copyright Deque Systems, Inc., licensed under MPL-2.0. The license is included in Resources/DevTools/axe-LICENSE. https://github.com/dequelabs/axe-core

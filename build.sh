@@ -510,6 +510,10 @@ cp Resources/Yab.sdef "$APP/Contents/Resources/Yab.sdef"
 # Offline source editor for native Developer Tools.
 rm -rf "$APP/Contents/Resources/DevTools"
 cp -R Resources/DevTools "$APP/Contents/Resources/DevTools"
+# The grammars code in an answer is colored by (CodeInk.swift).
+rm -rf "$APP/Contents/Resources/Syntax"
+cp -R Resources/Syntax "$APP/Contents/Resources/Syntax"
+test -s "$APP/Contents/Resources/Syntax/prism.js"
 # The scripts yab puts in pages (PageScript.swift). Without them the app
 # would fall back to this checkout's copy, which only the build Mac has.
 rm -rf "$APP/Contents/Resources/PageScripts"
